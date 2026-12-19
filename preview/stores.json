@@ -1,0 +1,64 @@
+{
+  "feedback": {
+    "form": "form.html?embedded=true"
+  },
+  "stores": {
+    "25": {
+      "photo": "img/store.jpg",
+      "note": "예시 화면입니다. 여기에 영업시간 같은 안내 문구를 넣을 수 있어요.",
+      "items": [
+        {
+          "name": "메뉴 이름 1",
+          "price": "0,000원",
+          "photo": "img/menu1.jpg"
+        },
+        {
+          "name": "메뉴 이름 2",
+          "price": "0,000원",
+          "photo": "img/menu2.jpg"
+        },
+        {
+          "name": "메뉴 이름 3",
+          "price": "0,000원",
+          "photo": "img/menu3.jpg"
+        },
+        {
+          "name": "메뉴 이름 4",
+          "price": "0,000원",
+          "photo": "img/menu4.jpg"
+        }
+      ]
+    },
+    "12": {
+      "photo": "img/store.jpg",
+      "items": [
+        {
+          "name": "메뉴 이름 1",
+          "price": "0,000원",
+          "photo": "img/menu1.jpg"
+        },
+        {
+          "name": "메뉴 이름 2",
+          "price": "0,000원",
+          "photo": "img/menu2.jpg"
+        }
+      ]
+    },
+    "20": {
+      "items": [
+        {
+          "name": "메뉴 이름 1",
+          "price": "0,000원"
+        },
+        {
+          "name": "메뉴 이름 2",
+          "price": "0,000원"
+        },
+        {
+          "name": "메뉴 이름 3",
+          "price": "0,000원"
+        }
+      ]
+    }
+  }
+}
