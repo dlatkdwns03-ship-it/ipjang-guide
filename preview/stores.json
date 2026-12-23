@@ -1,63 +1,207 @@
 {
-  "feedback": {
-    "form": "form.html?embedded=true"
-  },
+  "feedback": { "form": "form.html?embedded=true" },
+  "asof": "2026년 12월 키오스크 기준",
   "stores": {
-    "25": {
-      "photo": "img/store.jpg",
-      "note": "예시 화면입니다. 여기에 영업시간 같은 안내 문구를 넣을 수 있어요.",
+    "12": {
       "items": [
-        {
-          "name": "메뉴 이름 1",
-          "price": "0,000원",
-          "photo": "img/menu1.jpg"
-        },
-        {
-          "name": "메뉴 이름 2",
-          "price": "0,000원",
-          "photo": "img/menu2.jpg"
-        },
-        {
-          "name": "메뉴 이름 3",
-          "price": "0,000원",
-          "photo": "img/menu3.jpg"
-        },
-        {
-          "name": "메뉴 이름 4",
-          "price": "0,000원",
-          "photo": "img/menu4.jpg"
-        }
+        { "name": "두부된장찌개", "price": "7,000원", "tag": "실속상품", "photo": "img/12/01.jpg" },
+        { "name": "남도시래기국", "price": "9,000원", "photo": "img/12/02.jpg" },
+        { "name": "흑돼지김치찌개", "price": "10,000원", "photo": "img/12/03.jpg" },
+        { "name": "타향골 따귀탕", "price": "12,000원", "photo": "img/12/04.jpg" },
+        { "name": "순두부", "price": "9,500원", "photo": "img/12/05.jpg" },
+        { "name": "사골우거지국밥", "price": "7,000원", "tag": "실속상품", "photo": "img/12/06.jpg" },
+        { "name": "미역국", "price": "7,000원", "tag": "실속상품", "photo": "img/12/07.jpg" },
+        { "name": "청주식흑돼지짜글이", "price": "10,000원", "photo": "img/12/08.jpg" },
+        { "name": "김치찌개+비락식혜", "price": "11,700원", "tag": "신규", "photo": "img/12/09.jpg" },
+        { "name": "양평서울해장국", "price": "14,000원", "photo": "img/12/10.jpg" }
       ]
     },
-    "12": {
-      "photo": "img/store.jpg",
+    "13": {
       "items": [
-        {
-          "name": "메뉴 이름 1",
-          "price": "0,000원",
-          "photo": "img/menu1.jpg"
-        },
-        {
-          "name": "메뉴 이름 2",
-          "price": "0,000원",
-          "photo": "img/menu2.jpg"
-        }
+        { "name": "동물복지 간장돼지불고기덮밥", "price": "11,000원", "photo": "img/13/01.jpg" },
+        { "name": "동물복지 고추장돼지불고기덮밥", "price": "11,000원", "photo": "img/13/02.jpg" },
+        { "name": "입장 거봉포도돈가스", "price": "11,000원", "photo": "img/13/03.jpg" },
+        { "name": "입장 거봉포도치즈돈가스", "price": "12,000원", "photo": "img/13/04.jpg" },
+        { "name": "간장덮밥+제로콜라캔", "price": "12,100원", "photo": "img/13/05.jpg" },
+        { "name": "고추장덮밥+제로콜라캔", "price": "12,100원", "photo": "img/13/06.jpg" },
+        { "name": "돈가스", "price": "10,000원", "tag": "실속상품", "photo": "img/13/07.jpg" },
+        { "name": "포도돈가스+레몬에이드", "price": "12,400원", "photo": "img/13/08.jpg" },
+        { "name": "포도돈가스+제로콜라캔", "price": "12,100원", "photo": "img/13/09.jpg" },
+        { "name": "치즈돈가스+제로콜라캔", "price": "13,100원", "photo": "img/13/10.jpg" },
+        { "name": "치즈돈가스+레몬에이드", "price": "13,400원", "photo": "img/13/11.jpg" }
+      ]
+    },
+    "14": {
+      "items": [
+        { "name": "순대국밥", "price": "10,000원", "photo": "img/14/01.jpg" },
+        { "name": "순대만국밥", "price": "10,000원", "photo": "img/14/02.jpg" },
+        { "name": "모듬순대", "price": "16,000원", "photo": "img/14/03.jpg" }
+      ]
+    },
+    "15": {
+      "items": [
+        { "name": "한신즉석우동", "price": "5,500원", "tag": "실속상품", "photo": "img/15/01.jpg" },
+        { "name": "한신삼진어묵우동", "price": "8,000원", "photo": "img/15/02.jpg" },
+        { "name": "한신김치우동", "price": "7,000원", "photo": "img/15/03.jpg" },
+        { "name": "한신얼큰우동", "price": "6,500원", "photo": "img/15/04.jpg" },
+        { "name": "한신비빔우동", "price": "7,500원", "photo": "img/15/05.jpg" },
+        { "name": "한신얼큰삼진어묵우동", "price": "8,500원", "photo": "img/15/06.jpg" },
+        { "name": "도시락우동세트", "price": "11,000원", "photo": "img/15/07.jpg" },
+        { "name": "옛날도시락", "price": "6,000원", "photo": "img/15/08.jpg" },
+        { "name": "충무김밥", "price": "6,000원", "tag": "준비중" },
+        { "name": "충무김밥(포장용)", "price": "6,000원", "tag": "준비중" }
+      ]
+    },
+    "16": {
+      "items": [
+        { "name": "ex라면", "price": "4,000원", "tag": "실속상품", "photo": "img/16/01.jpg" },
+        { "name": "계란라면정식", "price": "6,000원", "photo": "img/16/02.jpg" },
+        { "name": "계란떡라면", "price": "5,500원", "photo": "img/16/03.jpg" },
+        { "name": "계란김치라면", "price": "5,500원", "photo": "img/16/04.jpg" },
+        { "name": "충무김밥", "price": "6,000원", "tag": "준비중" },
+        { "name": "추가공기밥", "price": "1,000원", "photo": "img/16/06.jpg" }
+      ]
+    },
+    "19": {
+      "items": [
+        { "name": "삼겹살구이김밥", "price": "6,900원", "photo": "img/19/01.jpg" },
+        { "name": "옛날잔치국수", "price": "7,000원", "photo": "img/19/02.jpg" },
+        { "name": "김치비빔국수", "price": "8,000원", "photo": "img/19/03.jpg" },
+        { "name": "김치삼겹덮밥", "price": "10,000원", "photo": "img/19/04.jpg" },
+        { "name": "삼겹살김밥(포장용)", "price": "6,900원", "photo": "img/19/05.jpg" },
+        { "name": "삼겹살고추장찌개", "price": "10,000원", "photo": "img/19/06.jpg" },
+        { "name": "고추장대패덮밥", "price": "10,000원", "tag": "신규", "photo": "img/19/07.jpg" },
+        { "name": "꼬막비빔밥", "price": "10,000원", "photo": "img/19/08.jpg" }
+      ]
+    },
+    "17": {
+      "items": [
+        { "name": "양념꼬치구이", "price": "5,000원", "photo": "img/17/01.jpg" },
+        { "name": "데리야끼구이꼬치", "price": "5,000원", "photo": "img/17/02.jpg" },
+        { "name": "청양마요구이꼬치", "price": "5,500원", "photo": "img/17/03.jpg" },
+        { "name": "청양마요타코야끼", "price": "6,000원", "photo": "img/17/04.jpg" },
+        { "name": "오리지널타코야끼 (보통맛)", "price": "5,000원", "photo": "img/17/05.jpg" },
+        { "name": "오리지널타코야끼 (매운맛)", "price": "5,000원", "photo": "img/17/06.jpg" },
+        { "name": "콘치즈타코야끼 (보통맛)", "price": "6,000원", "photo": "img/17/07.jpg" },
+        { "name": "콘치즈타코야끼 (매운맛)", "price": "6,000원", "photo": "img/17/08.jpg" },
+        { "name": "버터구이오징어", "price": "7,500원", "photo": "img/17/09.jpg" },
+        { "name": "[청년이구운] 바베큐오징어", "price": "10,000원", "photo": "img/17/10.jpg" },
+        { "name": "[청년이구운] 오다리망족", "price": "10,000원", "photo": "img/17/11.jpg" },
+        { "name": "[청년이구운] 쥐포줄포", "price": "10,000원", "photo": "img/17/12.jpg" }
       ]
     },
     "20": {
       "items": [
-        {
-          "name": "메뉴 이름 1",
-          "price": "0,000원"
-        },
-        {
-          "name": "메뉴 이름 2",
-          "price": "0,000원"
-        },
-        {
-          "name": "메뉴 이름 3",
-          "price": "0,000원"
-        }
+        { "name": "호두과자 (10개입)", "price": "3,200원", "tag": "알뜰간식", "photo": "img/20/01.jpg" },
+        { "name": "호두과자 (20개입)", "price": "6,400원", "photo": "img/20/02.jpg" },
+        { "name": "호두과자 선물용 (40개입)", "price": "12,800원", "desc": "식힌 제품으로 반품 사유가 되지 않습니다.", "photo": "img/20/03.jpg" },
+        { "name": "건어물 8종", "price": "11,000원", "photo": "img/20/04.jpg" }
+      ]
+    },
+    "21": {
+      "items": [
+        { "name": "닭강정", "price": "3,700원", "tag": "알뜰간식", "photo": "img/21/01.jpg" },
+        { "name": "닭강정(200g) 순한/매운맛", "price": "7,500원", "photo": "img/21/02.jpg" },
+        { "name": "닭강정(300g) 순한/매운맛", "price": "11,000원", "photo": "img/21/03.jpg" },
+        { "name": "후라이드닭꼬치", "price": "3,700원", "tag": "알뜰간식", "photo": "img/21/04.jpg" },
+        { "name": "오동통핫바", "price": "4,500원", "tag": "신규", "photo": "img/21/05.jpg" },
+        { "name": "오동통핫바(고추맛)", "price": "4,500원", "photo": "img/21/06.jpg" },
+        { "name": "까르보불닭치킨소시지", "price": "4,500원", "tag": "신규", "photo": "img/21/07.jpg" },
+        { "name": "닭다리살치킨바", "price": "5,500원", "photo": "img/21/08.jpg" },
+        { "name": "치즈팡팡소세지", "price": "4,500원", "photo": "img/21/09.jpg" },
+        { "name": "리얼땅콩빵(간식용)", "price": "5,000원", "photo": "img/21/10.jpg" },
+        { "name": "리얼땅콩빵(선물용)", "price": "10,000원", "photo": "img/21/11.jpg" },
+        { "name": "새우강정(7ea)", "price": "8,500원", "photo": "img/21/12.jpg" },
+        { "name": "새우닭강정", "price": "13,000원", "photo": "img/21/13.jpg" }
+      ]
+    },
+    "22": {
+      "items": [
+        { "name": "고추맛바", "price": "4,500원", "photo": "img/22/01.jpg" },
+        { "name": "핫도그", "price": "3,500원", "tag": "알뜰간식", "photo": "img/22/02.jpg" },
+        { "name": "감자핫도그", "price": "3,700원", "tag": "알뜰간식", "photo": "img/22/03.jpg" },
+        { "name": "소세지", "price": "3,500원", "tag": "알뜰간식", "photo": "img/22/04.jpg" },
+        { "name": "수제어묵", "price": "3,700원", "tag": "알뜰간식", "photo": "img/22/05.jpg" },
+        { "name": "해물바", "price": "3,700원", "tag": "알뜰간식", "photo": "img/22/06.jpg" },
+        { "name": "미니츄러스", "price": "3,700원", "tag": "알뜰간식", "photo": "img/22/07.jpg" },
+        { "name": "문어와오징어바", "price": "4,500원", "photo": "img/22/08.jpg" },
+        { "name": "임금님표 이천쌀핫도그", "price": "5,000원", "photo": "img/22/09.jpg" },
+        { "name": "바베큐빅소시지", "price": "5,000원", "photo": "img/22/10.jpg" },
+        { "name": "웨스턴핫바", "price": "4,500원", "photo": "img/22/11.jpg" }
+      ]
+    },
+    "23": {
+      "items": [
+        { "name": "바삭어포", "price": "3,700원", "group": "주전부리", "tag": "알뜰간식", "photo": "img/23/01.jpg" },
+        { "name": "옥수수", "price": "3,700원", "group": "주전부리", "tag": "알뜰간식", "photo": "img/23/02.jpg" },
+        { "name": "통감자", "price": "3,700원", "group": "주전부리", "tag": "알뜰간식", "photo": "img/23/03.jpg" },
+        { "name": "치즈스틱", "price": "5,000원", "group": "주전부리", "photo": "img/23/04.jpg" },
+        { "name": "매직핫도그", "price": "5,500원", "group": "주전부리", "tag": "신규", "photo": "img/23/05.jpg" },
+        { "name": "순살치킨꼬치", "price": "5,500원", "group": "주전부리", "photo": "img/23/06.jpg" },
+        { "name": "떡꼬치", "price": "3,700원", "group": "주전부리", "tag": "알뜰간식", "photo": "img/23/07.jpg" },
+        { "name": "떡햄바", "price": "3,700원", "group": "주전부리", "tag": "알뜰간식", "photo": "img/23/08.jpg" },
+        { "name": "떡볶이", "price": "3,700원", "group": "주전부리", "tag": "알뜰간식", "photo": "img/23/09.jpg" },
+        { "name": "오뎅꼬치", "price": "3,700원", "group": "주전부리", "tag": "알뜰간식", "photo": "img/23/10.jpg" },
+        { "name": "쫀득감자", "price": "5,000원", "group": "주전부리", "photo": "img/23/11.jpg" },
+        { "name": "전기오징어구이", "price": "9,500원", "group": "주전부리", "photo": "img/23/12.jpg" },
+        { "name": "쥐치포구이", "price": "4,500원", "group": "주전부리", "photo": "img/23/13.jpg" },
+        { "name": "게살맛칩", "price": "3,700원", "group": "주전부리", "tag": "알뜰간식", "photo": "img/23/14.jpg" },
+        { "name": "치킨팝콘", "price": "3,700원", "group": "주전부리", "tag": "알뜰간식", "photo": "img/23/15.jpg" },
+        { "name": "믹스너트", "price": "10,000원", "group": "공산품", "photo": "img/23/16.jpg" },
+        { "name": "고구마스틱", "price": "4,500원", "group": "공산품", "photo": "img/23/17.jpg" },
+        { "name": "구슬아이스크림", "price": "4,000원", "group": "공산품", "photo": "img/23/18.jpg" },
+        { "name": "아이스홍시", "price": "3,000원", "group": "공산품", "tag": "준비중" }
+      ]
+    },
+    "24": {
+      "items": [
+        { "name": "토스타토스트", "price": "5,500원", "group": "토스트&핫도그" },
+        { "name": "햄앤치즈토스트", "price": "6,000원", "group": "토스트&핫도그", "photo": "img/24/02.jpg" },
+        { "name": "치즈앤치즈", "price": "6,000원", "group": "토스트&핫도그", "photo": "img/24/03.jpg" },
+        { "name": "빵빵빵토스트", "price": "6,000원", "group": "토스트&핫도그", "photo": "img/24/04.jpg" },
+        { "name": "베이컨토스트", "price": "6,500원", "group": "토스트&핫도그", "photo": "img/24/05.jpg" },
+        { "name": "시그니처토스트", "price": "7,500원", "group": "토스트&핫도그", "photo": "img/24/06.jpg" },
+        { "name": "스페셜햄토스트", "price": "7,000원", "group": "토스트&핫도그", "photo": "img/24/07.jpg" },
+        { "name": "토스타에그핫도그", "price": "6,000원", "group": "토스트&핫도그", "photo": "img/24/08.jpg" },
+        { "name": "청양에그핫도그", "price": "6,000원", "group": "토스트&핫도그", "photo": "img/24/09.jpg" },
+        { "name": "베이컨에그핫도그", "price": "6,000원", "group": "토스트&핫도그", "photo": "img/24/10.jpg" }
+      ]
+    },
+    "30": {
+      "items": [
+        { "name": "바니츄러스", "price": "5,900원", "photo": "img/30/01.jpg" },
+        { "name": "바니츄딥", "price": "7,300원", "photo": "img/30/02.jpg" },
+        { "name": "츄러스핫도그", "price": "5,500원", "photo": "img/30/03.jpg" },
+        { "name": "바니아츄", "price": "5,900원", "photo": "img/30/04.jpg" },
+        { "name": "바니아츄 초코토핑", "price": "6,900원", "photo": "img/30/05.jpg" },
+        { "name": "소프트아이스크림", "price": "4,900원", "photo": "img/30/06.jpg" },
+        { "name": "초코토핑 아이스크림", "price": "5,900원", "photo": "img/30/07.jpg" },
+        { "name": "회오리감자", "price": "4,500원", "photo": "img/30/08.jpg" },
+        { "name": "치즈볼", "price": "4,500원", "photo": "img/30/09.jpg" },
+        { "name": "아이스크림 콤보", "price": "10,500원", "photo": "img/30/10.jpg" },
+        { "name": "음료 콤보", "price": "7,900원", "photo": "img/30/11.jpg" },
+        { "name": "음료", "price": "2,500원", "photo": "img/30/12.jpg" },
+        { "name": "초코딥소스", "price": "1,500원", "photo": "img/30/13.jpg" }
+      ]
+    },
+    "31": {
+      "items": [
+        { "name": "떡햄꼬치", "price": "4,500원", "group": "만쥬&만두", "photo": "img/31/01.jpg" },
+        { "name": "수제소세지말이", "price": "4,500원", "group": "만쥬&만두", "photo": "img/31/02.jpg" },
+        { "name": "어니언치즈어묵말이", "price": "4,500원", "group": "만쥬&만두", "photo": "img/31/03.jpg" },
+        { "name": "유별난고기만두", "price": "7,500원", "group": "만쥬&만두", "photo": "img/31/04.jpg" },
+        { "name": "유별난김치만두", "price": "7,500원", "group": "만쥬&만두", "photo": "img/31/05.jpg" },
+        { "name": "만쥬리아", "price": "3,700원", "group": "만쥬&만두", "tag": "알뜰간식", "photo": "img/31/06.jpg" },
+        { "name": "빅소세지", "price": "4,500원", "group": "만쥬&만두", "photo": "img/31/07.jpg" },
+        { "name": "만쥬리아 간식용", "price": "5,000원", "group": "만쥬&만두", "photo": "img/31/08.jpg" },
+        { "name": "만쥬리아 선물용", "price": "10,000원", "group": "만쥬&만두", "photo": "img/31/09.jpg" },
+        { "name": "허브통살꼬치", "price": "5,500원", "group": "만쥬&만두", "photo": "img/31/10.jpg" },
+        { "name": "치즈핫도그", "price": "4,500원", "group": "만쥬&만두", "photo": "img/31/11.jpg" },
+        { "name": "십원빵(팥앙금)", "price": "4,000원", "group": "만쥬&만두", "photo": "img/31/12.jpg" },
+        { "name": "십원빵(슈크림)", "price": "4,000원", "group": "만쥬&만두", "photo": "img/31/13.jpg" },
+        { "name": "십원빵(치즈)", "price": "4,000원", "group": "만쥬&만두", "photo": "img/31/14.jpg" },
+        { "name": "HOT 아메리카노(S)", "price": "3,500원", "group": "만쥬&만두", "photo": "img/31/15.jpg" },
+        { "name": "ICE 아메리카노(S)", "price": "3,500원", "group": "만쥬&만두", "photo": "img/31/16.jpg" }
       ]
     }
   }

@@ -37,7 +37,7 @@ button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
 </style>
 </head>
 <body>
-<p style="margin:0;padding:8px 16px;background:#F2D54A;color:#2A2300;font:700 13px/1.4 sans-serif;text-align:center">검토용 미리보기입니다. 회색 사진과 "메뉴 이름"은 예시예요.</p>
+<p style="margin:0;padding:8px 16px;background:#F2D54A;color:#2A2300;font:700 13px/1.4 sans-serif;text-align:center">검토용 미리보기입니다. 손님용 안내도에는 아직 메뉴가 나오지 않습니다.</p>
 
 <style>
 .top{background:var(--grape);color:var(--on-grape)}
@@ -292,7 +292,7 @@ button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
   <div class="info tip" id="info">
     <svg class="tap" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.4 12.2V5.4a1.8 1.8 0 0 1 3.6 0v5l4.4 1.2a2.5 2.5 0 0 1 1.8 2.8l-.6 4A3.1 3.1 0 0 1 15.5 21h-3.4a3.1 3.1 0 0 1-2.5-1.3l-3.3-4.6a1.6 1.6 0 0 1 2.4-2.1z" fill="currentColor"/><path d="M6.3 6.6a5.5 5.5 0 0 1 9.8 0" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" opacity=".55"/></svg>
     <span class="no" id="info-no" hidden></span>
-    <p class="info-t" aria-live="polite"><strong id="info-name">번호를 누르면 매장 이름이 나옵니다</strong><span id="info-sub"></span></p>
+    <p class="info-t" aria-live="polite"><strong id="info-name">번호를 누르면 매장 이름과 메뉴가 나옵니다</strong><span id="info-sub"></span></p>
     <button type="button" class="info-menu" id="info-menu" hidden>메뉴</button>
     <div class="zoom" role="group" aria-label="지도 크기">
       <button type="button" id="zoom-out" aria-label="지도 작게" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button>
@@ -457,17 +457,26 @@ button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .shop{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:14px;background:var(--ground)}
 .note{margin:10px 0 0;color:var(--muted);font-size:14px}
 .menu-h{margin:18px 0 10px;font:400 20px/1.25 var(--display);letter-spacing:.02em}
-.menu{display:grid;grid-template-columns:repeat(auto-fill,minmax(136px,1fr));gap:14px 10px;margin:0;padding:0;list-style:none}
-.menu li{display:grid;align-content:start;gap:1px;min-width:0}
-.menu .pic{aspect-ratio:1;margin-bottom:6px;border-radius:12px;background:var(--ground);overflow:hidden}
-.menu .pic:empty{display:none}
+.sheet-body>.menu-h:first-child{margin-top:0}
+.menu-h.sub{font:700 17px/1.3 var(--body);letter-spacing:0}
+.menu{display:grid;grid-template-columns:repeat(auto-fill,minmax(136px,1fr));gap:18px 12px;margin:0;padding:0;list-style:none}
+.menu li{display:grid;align-content:start;gap:2px;min-width:0}
+.menu .pic{aspect-ratio:3/2;margin-bottom:6px;border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:hidden}
+.menu .pic:empty{background:var(--ground) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%23B9AFC6' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 23h34a17 17 0 0 1-10 15.4V41H17v-2.6A17 17 0 0 1 7 23z'/%3E%3Cpath d='M18 16c-2-2.5 2-4 0-7M27 16c-2-2.5 2-4 0-7'/%3E%3C/svg%3E") center/38px no-repeat}   /* 사진이 없는 메뉴 */
 .menu img{display:block;width:100%;height:100%;object-fit:cover}
 .menu b{font-size:15px;font-weight:600;line-height:1.3}
-.menu span{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.menu .cost{display:flex;flex-wrap:wrap;align-items:center;gap:3px 7px;margin:0;font-size:15px;font-variant-numeric:tabular-nums}
+.menu .mark{padding:1px 7px;border-radius:999px;background:var(--tip);color:var(--grape);font-size:12px;font-weight:600;line-height:1.5}
+.menu .mark.new{background:#FDE7EF;color:#B3204F}
+.menu .off .cost,.menu .off b{color:var(--muted)}
+.menu .off .mark{background:var(--line);color:#4F475B}
+.menu small{color:var(--muted);font-size:13px;line-height:1.4}
 .menu.plain{grid-template-columns:1fr;gap:0}
 .menu.plain li{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid var(--line)}
-.menu.plain span{flex:none}
-.where{display:block;width:100%;height:46px;margin-top:20px;border:1.5px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font:600 15px var(--body)}
+.menu.plain .pic{display:none}
+.menu.plain .cost{flex:none;flex-direction:row-reverse}
+.asof{margin:18px 0 0;color:var(--muted);font-size:13px}
+.where{display:block;width:100%;height:46px;margin-top:14px;border:1.5px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font:600 15px var(--body)}
 .sheet-body.form{display:flex;flex-direction:column;padding:0;overflow:hidden}
 .sheet-body.form iframe{flex:1;min-height:0;width:100%;border:0;background:var(--surface)}
 .sheet-body.form .out{flex:none;display:block;padding:10px 16px 14px;border-top:1.5px solid var(--line);color:var(--muted);font-size:13px;text-align:center}
@@ -500,7 +509,8 @@ button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
   const zoomIn = $('#zoom-in'), zoomOut = $('#zoom-out');
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
   const HINT = [infoName.textContent, infoSub.textContent];
-  const norm = s => (s || '').toLowerCase().replace(/[\s\/()·,.-]/g, '');
+  const SAME = [['까스', '가스'], ['소세지', '소시지'], ['추러스', '츄러스'], ['오뎅', '어묵'], ['모둠', '모듬'], ['찌게', '찌개']];   // 흔히 다르게 적는 말
+  const norm = s => SAME.reduce((t, [a, b]) => t.split(a).join(b), (s || '').toLowerCase().replace(/[\s\/()\[\]·,.+&-]/g, ''));
 
   // 목록의 한 줄이 시설 하나다. 지도의 번호 표지와 방은 data-id로 잇는다.
   const rows = $$('.row', list);
@@ -718,10 +728,12 @@ button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
     const img = el('img', cls);
     img.alt = alt;
     img.decoding = 'async';
+    img.loading = 'lazy';
     img.addEventListener('error', () => img.remove());   // 사진이 없으면 자리를 비운다
     img.src = src;
     return img;
   };
+  let asof = '';   // 가격 기준일(stores.json의 asof)
   let pushed = false;   // 휴대폰의 뒤로 가기로도 닫히게 방문 기록에 한 칸을 넣어 둔다
   function showSheet(tall) {
     sheet.classList.toggle('tall', !!tall);
@@ -754,15 +766,23 @@ button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
     if (d.note) sheetBody.append(el('p', 'note', d.note));
     const items = Array.isArray(d.items) ? d.items : [];
     if (items.length) {
-      const ul = el('ul', items.some(m => m.photo) ? 'menu' : 'menu plain');
+      const look = items.some(m => m.photo) ? 'menu' : 'menu plain';
+      let ul, group;
       for (const m of items) {
-        const li = el('li'), pic = el('div', 'pic');
+        if (!ul || m.group !== group) {   // 분류가 바뀌면 제목을 달고 새로 시작한다
+          group = m.group;
+          ul = el('ul', look);
+          sheetBody.append(el('h3', group ? 'menu-h sub' : 'menu-h', group || '판매 메뉴'), ul);
+        }
+        const li = el('li', m.tag === '준비중' ? 'off' : ''), pic = el('div', 'pic'), cost = el('p', 'cost');
         if (m.photo) pic.append(photo(m.photo, m.name, ''));
-        li.append(pic, el('b', '', m.name));
-        if (m.price) li.append(el('span', '', m.price));
+        if (m.price) cost.append(el('span', '', m.price));
+        if (m.tag) cost.append(el('span', m.tag === '신규' ? 'mark new' : 'mark', m.tag));
+        li.append(pic, el('b', '', m.name), cost);
+        if (m.desc) li.append(el('small', '', m.desc));
         ul.append(li);
       }
-      sheetBody.append(el('h3', 'menu-h', '판매 메뉴'), ul);
+      if (asof) sheetBody.append(el('p', 'asof', `가격은 ${asof}이며 바뀔 수 있습니다.`));
     }
     const where = el('button', 'where', '지도에서 위치 보기');
     where.type = 'button';
@@ -787,11 +807,12 @@ button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
   }
   function applyContent(data) {
     if (typeof sheet.showModal !== 'function') return;   // 아주 오래된 브라우저에서는 메뉴 화면을 켜지 않는다
+    asof = data.asof || '';
     for (const [id, d] of Object.entries(data.stores || {})) {
       const it = item.get(id), items = d && Array.isArray(d.items) ? d.items : [];
       if (!it || it.detail || !d || !(d.photo || items.length)) continue;
       it.detail = d;
-      it.key += norm(items.map(m => m.name).join(' '));   // 메뉴 이름으로도 찾을 수 있게
+      it.key += norm(items.map(m => [m.name, m.tag, m.group].join(' ')).join(' '));   // 메뉴 이름으로도 찾을 수 있게
       it.row.classList.add('has-menu');
       it.row.append(el('span', 'tag', '메뉴'));
     }
